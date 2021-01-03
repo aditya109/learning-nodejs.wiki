@@ -1,19 +1,18 @@
 ## Table of Contents
 
-- [Enhancing Node Performance](#enhancing-node-performance)
-  * [How to improve Node Performance?](#how-to-improve-node-performance-)
-    + [Normal NodeJS Server Flow](#normal-nodejs-server-flow)
-    + [How clustering solves this issue ?](#how-clustering-solves-this-issue--)
-      - [Blocking Process](#blocking-process)
-      - [Solving the Problem by using `fork()`](#solving-the-problem-by-using--fork---)
-        * [Another example of `fork()`:](#another-example-of--fork----)
-      - [Implementing Clustering in a normal `express` app](#implementing-clustering-in-a-normal--express--app)
-  * [Architecting Zero Downtime](#architecting-zero-downtime)
-  * [`PM2`](#-pm2-)
-  * [Databases](#databases)
-    + [Horizontal Partitioning (Sharding)](#horizontal-partitioning--sharding-)
-  * [Decomposing Services](#decomposing-services)
-  * [Service Orchestration](#service-orchestration)
+- [How to improve Node Performance?](#how-to-improve-node-performance-)
+  + [Normal NodeJS Server Flow](#normal-nodejs-server-flow)
+  + [How clustering solves this issue ?](#how-clustering-solves-this-issue--)
+    - [Blocking Process](#blocking-process)
+    - [Solving the Problem by using `fork()`](#solving-the-problem-by-using--fork---)
+      * [Another example of `fork()`:](#another-example-of--fork----)
+    - [Implementing Clustering in a normal `express` app](#implementing-clustering-in-a-normal--express--app)
+- [Architecting Zero Downtime](#architecting-zero-downtime)
+- [`PM2`](#-pm2-)
+- [Databases](#databases)
+  + [Horizontal Partitioning (Sharding)](#horizontal-partitioning--sharding-)
+- [Decomposing Services](#decomposing-services)
+- [Service Orchestration](#service-orchestration)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
