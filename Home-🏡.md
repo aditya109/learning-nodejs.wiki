@@ -5,6 +5,6 @@ Implementing NodeJS advanced concepts
 
 - [ ] [Internals Of Node 🧠](https://github.com/aditya109/learning-nodejs/wiki/Internals-Of-Node)
 - [ ] [Enhancing Node Performance ⏩](https://github.com/aditya109/learning-nodejs/wiki/Enhancing-Node-Performance)
-- [ ] [Implementations In `nodejs` 🛠](https://github.com/aditya109/learning-nodejs/wiki/3.-Implementations-in-NodeJS)
+- [ ] [Implementations In nodejs 🛠](https://github.com/aditya109/learning-nodejs/wiki/3.-Implementations-in-NodeJS)
 
   
