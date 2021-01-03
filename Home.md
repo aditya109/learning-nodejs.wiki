@@ -5,15 +5,6 @@ Concepts Covered Here:
 
 - [ ] [Internals Of Node](https://github.com/aditya109/learning-nodejs/wiki/Internals-Of-Node)
 - [ ] Enhancing Node Performance
-  - [ ] async, promise, await
-  - [ ] clustering
-  - [ ] db
-  - [ ] forking
-  - [ ] `pm2`
-  - [ ] service-decomposition
-  - [ ] service-orchestration
-  - [ ] sharding
-  - [ ] zero-downtime
 - [ ] RabbitMQ
 - [ ] Socket IO
 - [ ] Passport JS
